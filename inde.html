@@ -1,0 +1,31 @@
+
+<p id="title">GUESS THE NUMBER(1 to 10)</p>
+<input id="num1">
+
+<button onclick="che()">Check</button>
+
+<p id="res">YOU ARE WRONG/RIGHT</p>
+<p id ="score">Score:10</p>
+<script>
+    var a =document.getElementById("num1")
+    var re=document.getElementById("res")
+    var score = document.getElementById("score")
+    var ran=Math.floor(Math.random()*10)+1
+    var scor=10
+    function che(){
+        var e=a.value
+        if(e==ran){
+            console.log("YOU ARE RIGHT!")
+            re.textContent="YOU ARE RIGHT!"
+            alert("YOU WON!")
+        } 
+        else {
+            scor=scor-1
+            score.textContent="Score:"+scor
+            console.log("YOU ARE WRONG!")
+            re.textContent="YOU ARE WRONG!"
+        }
+    }
+</script>
+    
+
